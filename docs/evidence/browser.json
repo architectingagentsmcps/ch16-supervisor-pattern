@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "chapter": 16,
+  "checks": [
+    "chapter-specific overview",
+    "real supervisor and three scoped native-MCP children",
+    "actual child scope denial stays explicit",
+    "390px layout without document horizontal overflow",
+    "shared native-MCP baseline preserved",
+    "OpenAPI inventory matches actual endpoints and self-hosted Swagger works",
+    "specific concept flashcards and source explanations",
+    "seven distinct original questions graded"
+  ],
+  "page_errors": []
+}

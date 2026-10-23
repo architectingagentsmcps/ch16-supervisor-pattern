@@ -1,0 +1,104 @@
+{
+  "number": 16,
+  "slug": "supervisor-pattern",
+  "title": "Delegate Without Expanding Authority",
+  "goal": "Supervise explanation, practice and calculation specialists with narrowed resource scopes.",
+  "port": 8295,
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What does a delegated task carry?",
+      "options": [
+        "One allowed tool, resource and call allowance",
+        "A root database password",
+        "Unlimited permission",
+        "Only a UI color"
+      ],
+      "correct": 0,
+      "explanation": "One allowed tool, resource and call allowance."
+    },
+    {
+      "id": "q2",
+      "question": "Can the calculation child read a lesson?",
+      "options": [
+        "Always",
+        "No, its service independently rejects it",
+        "Only after a model asks",
+        "Only with a longer prompt"
+      ],
+      "correct": 1,
+      "explanation": "No, its service independently rejects it."
+    },
+    {
+      "id": "q3",
+      "question": "What checks the returned delegated evidence?",
+      "options": [
+        "Only confidence",
+        "Only HTTP status",
+        "The supervisor and API deterministic contracts",
+        "Only a diagram"
+      ],
+      "correct": 2,
+      "explanation": "The supervisor and API deterministic contracts."
+    },
+    {
+      "id": "q4",
+      "question": "What does a zero team allowance do?",
+      "options": [
+        "Calls all three children",
+        "Raises the allowance",
+        "Starts a hidden fallback",
+        "Denies before delegation"
+      ],
+      "correct": 3,
+      "explanation": "Denies before delegation."
+    },
+    {
+      "id": "q5",
+      "question": "Are these reference specialists autonomous LLMs?",
+      "options": [
+        "Yes",
+        "No, they implement retained deterministic tasks",
+        "Only in separate containers",
+        "Only after refresh"
+      ],
+      "correct": 1,
+      "explanation": "No, they implement retained deterministic tasks."
+    },
+    {
+      "id": "q6",
+      "question": "Does a service capability identify a learner?",
+      "options": [
+        "Yes",
+        "Only if long",
+        "No, it protects a service interface",
+        "Only for VLANs"
+      ],
+      "correct": 2,
+      "explanation": "No, it protects a service interface."
+    },
+    {
+      "id": "q7",
+      "question": "What remains after the second child fails?",
+      "options": [
+        "Prior verified results and explicit failure events",
+        "A fabricated complete pack",
+        "No observations",
+        "New authority"
+      ],
+      "correct": 0,
+      "explanation": "Prior verified results and explicit failure events."
+    }
+  ],
+  "knowledge": {
+    "about": "Chapter 16: Delegate Without Expanding Authority. Supervise explanation, practice and calculation specialists with narrowed resource scopes. Original partial v1.1 draft corpus; independent review pending. No real-device writes or production IAM claim.",
+    "concept": "Supervise explanation, practice and calculation specialists with narrowed resource scopes. Run the successful case, keep its failure contrast and explain the boundary.",
+    "architecture": "React -> API -> supervisor-agent -> three separate scoped specialists -> native course MCP -> PostgreSQL evidence -> independent result verification.",
+    "patterns": "A supervisor chooses retained child work but cannot widen the child's fixed tool allowlist. Each child has its own module/container and private service capability.",
+    "formulas": "Known tool calls <= request.max_calls <= 3; each delegation admits one tool/resource. A transport failure marks tool-call accounting uncertain rather than claiming zero.",
+    "glossary": "Supervisor: coordinator. Delegation: narrowed task. Child scope: independent allowlist. Capability: private service credential, not learner authentication.",
+    "models": "Deterministic retained task/reference policies, not autonomous reasoning or a learning-outcome model. Azure is opt-in for the shared baseline proposer only.",
+    "code": "chapter_features.py exposes this chapter's contracts. delegation.py and the separate specialist modules enforce roles/resources. team_client.py independently checks supervisor output. board.py implements durable CAS. selection.py retains equal-contract comparison rows and an explicit complexity-order ADR.",
+    "tools": "Python, FastAPI, Pydantic, HTTPX, SQLAlchemy, PostgreSQL, native MCP, React, TypeScript, Vite, Docker Compose, pytest and Playwright. LangGraph and Temporal were introduced in earlier chapters; these bounded labs need neither engine."
+  }
+}
